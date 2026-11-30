@@ -1476,6 +1476,58 @@
           ]
         }
       }
+    },
+    {
+      "id": "cohere_transcribe_2",
+      "display_name": "Cohere Transcribe 2.0 (early access, coscribe-2B-v1.1-rc08)",
+      "adapter": "default",
+      "single_output": true,
+      "languages": {
+        "en": {
+          "raw_file": "predictions/raw/cohere_transcribe_2/en.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_english",
+          "splits": [
+            "train",
+            "validation",
+            "test"
+          ]
+        },
+        "de": {
+          "raw_file": "predictions/raw/cohere_transcribe_2/de.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_german",
+          "splits": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cohere_transcribe_2_nano",
+      "display_name": "Cohere Transcribe 2.0 Nano (early access, coscribe-0.5B-v1.1-rc08)",
+      "adapter": "default",
+      "single_output": true,
+      "languages": {
+        "en": {
+          "raw_file": "predictions/raw/cohere_transcribe_2_nano/en.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_english",
+          "splits": [
+            "train",
+            "validation",
+            "test"
+          ]
+        },
+        "de": {
+          "raw_file": "predictions/raw/cohere_transcribe_2_nano/de.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_german",
+          "splits": [
+            "test"
+          ]
+        }
+      }
     }
   ]
 }
