@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or its results, please cite it."
+title: "Nyra Verbatim Speech Benchmark"
+type: software
+authors:
+  - family-names: "Wagner"
+    given-names: "Laurin"
+    affiliation: "nyra labs"
+url: "https://github.com/nyrahealth/nyra_verbatim_speech_benchmark"
+date-released: "2026-04-07"

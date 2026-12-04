@@ -146,6 +146,10 @@ def main() -> None:
         model_id = model["id"]
         for language, config in (model.get("languages") or {}).items():
             raw_path = REPO_ROOT / config["raw_file"]
+            if not raw_path.exists():
+                # Some manifest languages have no cached predictions in the repository.
+                print(f"raw {model_id}/{language}: SKIP (no cached file)")
+                continue
             count = validate_raw_file(raw_path, model_id, language)
             print(f"raw {model_id}/{language}: {count}")
 

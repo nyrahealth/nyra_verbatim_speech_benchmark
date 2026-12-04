@@ -1,0 +1,38 @@
+name: Benchmark a system
+description: Ask us to add an ASR model or speech API to the leaderboard.
+title: "Benchmark request: <system name>"
+labels: ["benchmark request"]
+body:
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Name and a link to the model, repository or API documentation.
+    validations:
+      required: true
+  - type: dropdown
+    id: deployment
+    attributes:
+      label: How it runs
+      options:
+        - Local (open weights or code)
+        - Hosted API
+    validations:
+      required: true
+  - type: checkboxes
+    id: languages
+    attributes:
+      label: Languages
+      options:
+        - label: English
+        - label: German
+  - type: textarea
+    id: access
+    attributes:
+      label: How to run it
+      description: Install command or model id, and any setting that makes the output verbatim (for example a "keep fillers" option or a prompt). For hosted APIs, how to obtain a key (please do not post keys here).
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Output conventions for fillers, fragments and sound tags, or whether you can contribute the predictions yourself.
