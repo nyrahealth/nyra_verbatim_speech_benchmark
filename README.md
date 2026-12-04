@@ -11,11 +11,13 @@ in English and German.
   <img alt="18 systems" src="https://img.shields.io/badge/systems-18-2f46ff">
   <img alt="Languages: English, German" src="https://img.shields.io/badge/languages-English%20%7C%20German-2f46ff">
   <a href="https://github.com/nyrahealth/nyra_verbatim_speech_benchmark/commits/main"><img alt="Last update" src="https://img.shields.io/github/last-commit/nyrahealth/nyra_verbatim_speech_benchmark?label=last%20update&color=555"></a>
+  <a href="https://huggingface.co/spaces/nyralabs/verbatim-speech-benchmark"><img alt="Leaderboard on Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20leaderboard-Hugging%20Face%20Space-ffd21e"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-555"></a>
   <a href="#-add-your-system"><img alt="New systems welcome" src="https://img.shields.io/badge/new%20systems-welcome-1a7f37"></a>
 </p>
 
 <p>
+  <a href="https://huggingface.co/spaces/nyralabs/verbatim-speech-benchmark">🤗 Interactive leaderboard</a> ·
   <a href="#-leaderboard">🏆 Leaderboard</a> ·
   <a href="#-what-is-measured">🔍 What is measured</a> ·
   <a href="#-add-your-system">📤 Add your system</a> ·
@@ -29,7 +31,9 @@ in English and German.
 > **On word error rate these systems are 7 points apart. On keeping what was actually said, they are 85 points apart.**
 
 One clip from the English set, with each system's raw output (the disfluencies it kept are
-highlighted):
+highlighted).
+🔊 **[Listen to the clip](https://nyralabs-verbatim-speech-benchmark.static.hf.space/index.html#example)**
+on the leaderboard page, or download the [recording](docs/audio/example_clip.mp3).
 
 | | Transcript |
 | --- | --- |
