@@ -36,6 +36,7 @@ PROVIDER_BADGE_CONFIG = {
     "gradium": ("Gradium", "7C3AED", "", "white"),
     "inworld": ("Inworld", "FF6B00", "", "white"),
     "mai_transcribe_15": ("Microsoft", "5E5E5E", "microsoft", "white"),
+    "mai_transcribe_25": ("Microsoft", "5E5E5E", "microsoft", "white"),
     "whisper_large_v3": ("OpenAI", "412991", "openai", "white"),
     "xai_grok": ("xAI", "111111", "", "white"),
 }
