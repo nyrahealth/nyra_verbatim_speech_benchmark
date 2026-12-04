@@ -11,6 +11,7 @@ in English and German.
   <img alt="18 systems" src="https://img.shields.io/badge/systems-18-2f46ff">
   <img alt="Languages: English, German" src="https://img.shields.io/badge/languages-English%20%7C%20German-2f46ff">
   <a href="https://github.com/nyrahealth/nyra_verbatim_speech_benchmark/commits/main"><img alt="Last update" src="https://img.shields.io/github/last-commit/nyrahealth/nyra_verbatim_speech_benchmark?label=last%20update&color=555"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-555"></a>
   <a href="#-add-your-system"><img alt="New systems welcome" src="https://img.shields.io/badge/new%20systems-welcome-1a7f37"></a>
 </p>
 
@@ -221,4 +222,4 @@ Any Hugging Face audio dataset with `id`, `audio`, `verbatim_transcript` and
 
 ## License
 
-MIT
+[MIT](LICENSE)
