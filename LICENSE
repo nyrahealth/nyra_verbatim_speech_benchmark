@@ -19,8 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-This MIT License covers the inference code in this repository only. The
-model files distributed on the Hugging Face Hub (nyralabs/nyra_forced_aligner_*)
-and the Outputs they generate are licensed separately under the nyra health
-Non-Commercial Research License; see the LICENSE.md in each model repository.
