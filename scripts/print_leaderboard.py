@@ -83,11 +83,17 @@ def model_label(row: Dict[str, Any], names: Dict[str, str]) -> str:
     return f"{badge} {name}" if badge else name
 
 
+PLAIN_HEADERS = [
+    "Disfluency F1", "Filler F1", "Vocal sound F1", "Cutoff F1", "Repetition F1", "vWER",
+]
+
+
 def print_table(
     rows: List[Dict[str, Any]],
     language: str,
     title: str,
     names: Dict[str, str],
+    plain: bool = False,
 ) -> str:
     selected = [row for row in rows if row["language"] == language]
     selected.sort(
@@ -97,6 +103,20 @@ def print_table(
         ),
         reverse=True,
     )
+
+    if plain:
+        # README format: rank column, no provider badges, a dagger on partial runs.
+        full = max((row["num_records"] for row in selected), default=0)
+        lines = [f"## {title}", "",
+                 "| # | System | " + " | ".join(PLAIN_HEADERS) + " |",
+                 "| ---: | --- |" + " ---: |" * len(PLAIN_HEADERS)]
+        for rank, row in enumerate(selected, start=1):
+            name = names.get(row["model"], row["model"])
+            if row["num_records"] < full:
+                name += f" † (n={row['num_records']})"
+            values = [fmt(row.get(key)).rstrip("%") for _, key in METRICS]
+            lines.append(f"| {rank} | {name} | " + " | ".join(values) + " |")
+        return "\n".join(lines)
 
     lines = [f"## {title}", ""]
     header = "| Model | n | " + " | ".join(label for label, _ in METRICS) + " |"
@@ -116,14 +136,16 @@ def main() -> None:
     parser.add_argument("--summary", default=str(DEFAULT_SUMMARY))
     parser.add_argument("--models", default=str(DEFAULT_MODELS))
     parser.add_argument("--output", default="")
+    parser.add_argument("--plain", action="store_true",
+                        help="README format: rank column, no provider badges.")
     args = parser.parse_args()
 
     rows = load_json(Path(args.summary)).get("results", [])
     names = display_names(Path(args.models))
     text = "\n\n".join(
         [
-            print_table(rows, "en", "English", names),
-            print_table(rows, "de", "German", names),
+            print_table(rows, "en", "English", names, args.plain),
+            print_table(rows, "de", "German", names, args.plain),
         ]
     )
     if args.output:
