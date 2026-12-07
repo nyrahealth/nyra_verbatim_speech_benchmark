@@ -73,9 +73,9 @@ lower is better. All values are percentages.
 | 2 | CrisperWhisper2.0 | 90.7 | 94.3 | 83.5 | 89.3 | 87.8 | 3.6 |
 | 3 | ElevenLabs Scribe v2 | 90.3 | 95.5 | 83.4 | 80.1 | 87.9 | 3.2 |
 | 4 | ElevenLabs Scribe v3 (scribe_v3) | 88.8 | 95.0 | 85.9 | 67.8 | 87.3 | 3.1 |
-| 5 | Cohere Transcribe 2.0 (pre-release checkpoint coscribe-2B-v1.1-rc08) | 84.7 | 96.3 | 0.0 | 87.3 | 86.9 | 3.4 |
+| 5 | Cohere Transcribe 2.0 (pre-release checkpoint) | 84.7 | 96.3 | 0.0 | 87.3 | 86.9 | 3.4 |
 | 6 | Inworld STT (inworld/inworld-stt-1) | 84.4 | 95.2 | 10.7 | 84.8 | 86.8 | 4.0 |
-| 7 | Cohere Transcribe 2.0 Nano (pre-release checkpoint coscribe-0.5B-v1.1-rc08) | 84.4 | 95.2 | 0.0 | 89.8 | 87.0 | 4.0 |
+| 7 | Cohere Transcribe 2.0 Nano (pre-release checkpoint) | 84.4 | 95.2 | 0.0 | 89.8 | 87.0 | 4.0 |
 | 8 | MAI-Transcribe-1.5 (Microsoft, mai-transcribe-1.5) | 84.0 | 95.8 | 0.0 | 83.3 | 86.8 | 3.6 |
 | 9 | xAI Grok Speech-to-Text | 73.9 | 84.4 | 0.0 | 60.3 | 83.4 | 4.7 |
 | 10 | CrisperWhisper 1.0 (nyrahealth/CrisperWhisper) | 71.4 | 81.8 | 0.0 | 81.1 | 67.9 | 6.2 |
@@ -105,8 +105,8 @@ lower is better. All values are percentages.
 | 4 | ElevenLabs Scribe v2 | 89.3 | 98.5 | 80.4 | 77.7 | 88.1 | 4.2 |
 | 5 | MAI-Transcribe-1.5 (Microsoft, mai-transcribe-1.5) | 85.0 | 97.5 | 0.0 | 89.5 | 88.9 | 6.6 |
 | 6 | MAI-Transcribe-2.5 (Microsoft, mai-transcribe-2.5) | 84.6 | 98.0 | 0.0 | 96.3 | 68.6 | 6.1 |
-| 7 | Cohere Transcribe 2.0 Nano (pre-release checkpoint coscribe-0.5B-v1.1-rc08) | 68.7 | 93.6 | 0.0 | 22.9 | 86.7 | 11.1 |
-| 8 | Cohere Transcribe 2.0 (pre-release checkpoint coscribe-2B-v1.1-rc08) | 68.6 | 94.0 | 0.0 | 24.1 | 83.7 | 11.3 |
+| 7 | Cohere Transcribe 2.0 Nano (pre-release checkpoint) | 68.7 | 93.6 | 0.0 | 22.9 | 86.7 | 11.1 |
+| 8 | Cohere Transcribe 2.0 (pre-release checkpoint) | 68.6 | 94.0 | 0.0 | 24.1 | 83.7 | 11.3 |
 | 9 | CrisperWhisper 1.0 (nyrahealth/CrisperWhisper) | 58.3 | 69.6 | 0.0 | 61.9 | 60.5 | 15.2 |
 | 10 | Inworld STT (inworld/inworld-stt-1) | 46.9 | 63.0 | 17.2 | 18.0 | 67.7 | 15.9 |
 | 11 | xAI Grok Speech-to-Text | 34.4 | 49.1 | 0.9 | 14.2 | 54.1 | 18.2 |
