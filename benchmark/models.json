@@ -1208,6 +1208,32 @@
       }
     },
     {
+      "id": "granite_speech_plus",
+      "display_name": "IBM Granite Speech 4.1 2B Plus (ibm-granite/granite-speech-4.1-2b-plus)",
+      "adapter": "default",
+      "single_output": true,
+      "languages": {
+        "en": {
+          "raw_file": "predictions/raw/granite_speech_plus/en.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_english",
+          "splits": [
+            "train",
+            "validation",
+            "test"
+          ]
+        },
+        "de": {
+          "raw_file": "predictions/raw/granite_speech_plus/de.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_german",
+          "splits": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
       "id": "whisper_large_v3",
       "display_name": "Whisper Large v3 (openai/whisper-large-v3)",
       "adapter": "default",

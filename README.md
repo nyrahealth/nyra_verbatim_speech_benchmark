@@ -3,12 +3,12 @@
 # Nyra Verbatim Speech Benchmark
 
 **Does a speech recognition system write down what was actually said?**<br>
-20 ASR models and speech APIs scored on fillers, repetitions, cut-off words and vocal sounds,
+21 ASR models and speech APIs scored on fillers, repetitions, cut-off words and vocal sounds,
 in English and German.
 
 <p>
   <a href="https://github.com/nyrahealth/nyra_verbatim_speech_benchmark/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/nyrahealth/nyra_verbatim_speech_benchmark?style=flat&logo=github&label=stars&color=e8590c"></a>
-  <img alt="20 systems" src="https://img.shields.io/badge/systems-20-2f46ff">
+  <img alt="21 systems" src="https://img.shields.io/badge/systems-21-2f46ff">
   <img alt="Languages: English, German" src="https://img.shields.io/badge/languages-English%20%7C%20German-2f46ff">
   <a href="https://github.com/nyrahealth/nyra_verbatim_speech_benchmark/commits/main"><img alt="Last update" src="https://img.shields.io/github/last-commit/nyrahealth/nyra_verbatim_speech_benchmark?label=last%20update&color=555"></a>
   <a href="https://huggingface.co/spaces/nyralabs/verbatim-speech-benchmark"><img alt="Leaderboard on Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20leaderboard-Hugging%20Face%20Space-ffd21e"></a>
@@ -85,10 +85,11 @@ lower is better. All values are percentages.
 | 14 | Fish Audio ASR | 49.7 | 30.5 | 0.0 | 60.1 | 82.1 | 5.9 |
 | 15 | MAI-Transcribe-2.5 (Microsoft, mai-transcribe-2.5) | 44.3 | 41.8 | 0.0 | 57.8 | 57.7 | 5.9 |
 | 16 | Gradium ASR | 34.0 | 13.7 | 0.0 | 57.5 | 61.3 | 9.7 |
-| 17 | NVIDIA Canary 1B v2 (nvidia/canary-1b-v2) | 26.6 | 26.7 | 0.0 | 48.9 | 30.5 | 9.0 |
-| 18 | Cohere Transcribe (CohereLabs/cohere-transcribe-03-2026) | 17.6 | 15.8 | 0.0 | 45.0 | 18.9 | 9.9 |
-| 19 | Whisper Large v3 (openai/whisper-large-v3) | 9.7 | 9.4 | 0.0 | 31.4 | 6.4 | 10.2 |
-| 20 | Cartesia Ink-Whisper (ink-whisper) | 7.6 | 6.0 | 0.0 | 32.5 | 3.7 | 10.4 |
+| 17 | IBM Granite Speech 4.1 2B Plus (ibm-granite/granite-speech-4.1-2b-plus) | 29.0 | 31.6 | 0.0 | 41.2 | 32.8 | 9.4 |
+| 18 | NVIDIA Canary 1B v2 (nvidia/canary-1b-v2) | 26.6 | 26.7 | 0.0 | 48.9 | 30.5 | 9.0 |
+| 19 | Cohere Transcribe (CohereLabs/cohere-transcribe-03-2026) | 17.6 | 15.8 | 0.0 | 45.0 | 18.9 | 9.9 |
+| 20 | Whisper Large v3 (openai/whisper-large-v3) | 9.7 | 9.4 | 0.0 | 31.4 | 6.4 | 10.2 |
+| 21 | Cartesia Ink-Whisper (ink-whisper) | 7.6 | 6.0 | 0.0 | 32.5 | 3.7 | 10.4 |
 
 † Scored on a subset of the clips.
 
@@ -116,9 +117,10 @@ lower is better. All values are percentages.
 | 15 | Fish Audio ASR | 13.1 | 0.0 | 0.0 | 6.4 | 63.5 | 20.3 |
 | 16 | Cohere Transcribe (CohereLabs/cohere-transcribe-03-2026) | 4.0 | 5.4 | 0.0 | 1.5 | 10.3 | 28.2 |
 | 17 | Gradium ASR | 3.4 | 0.0 | 0.0 | 6.4 | 13.7 | 23.5 |
-| 18 | NVIDIA Canary 1B v2 (nvidia/canary-1b-v2) | 1.0 | 0.7 | 0.0 | 1.5 | 2.7 | 24.4 |
-| 19 | Cartesia Ink-Whisper (ink-whisper) | 0.7 | 0.0 | 0.0 | 1.0 | 4.1 | 24.1 |
-| 20 | Whisper Large v3 (openai/whisper-large-v3) | 0.6 | 0.0 | 0.0 | 0.5 | 4.0 | 24.2 |
+| 18 | IBM Granite Speech 4.1 2B Plus (ibm-granite/granite-speech-4.1-2b-plus) | 3.4 | 0.0 | 0.0 | 4.9 | 16.8 | 23.9 |
+| 19 | NVIDIA Canary 1B v2 (nvidia/canary-1b-v2) | 1.0 | 0.7 | 0.0 | 1.5 | 2.7 | 24.4 |
+| 20 | Cartesia Ink-Whisper (ink-whisper) | 0.7 | 0.0 | 0.0 | 1.0 | 4.1 | 24.1 |
+| 21 | Whisper Large v3 (openai/whisper-large-v3) | 0.6 | 0.0 | 0.0 | 0.5 | 4.0 | 24.2 |
 
 </details>
 
@@ -135,6 +137,7 @@ see [Method](docs/METHOD.md#metrics).
 
 | Date | What changed |
 | --- | --- |
+| 7 Dec 2026 | IBM Granite Speech 4.1 2B Plus (open weights, run locally) added for English and German. |
 | 7 Dec 2026 | Cohere Transcribe 2.0 and 2.0 Nano added for English and German. |
 | 4 Dec 2026 | MAI-Transcribe-2.5 (Microsoft, via OpenRouter) added for English and German. |
 | 11 Nov 2026 | ElevenLabs Scribe v3 added for English and German. |

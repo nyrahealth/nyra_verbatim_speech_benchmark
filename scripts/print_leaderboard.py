@@ -39,6 +39,7 @@ PROVIDER_BADGE_CONFIG = {
     "inworld": ("Inworld", "FF6B00", "", "white"),
     "mai_transcribe_15": ("Microsoft", "5E5E5E", "microsoft", "white"),
     "mai_transcribe_25": ("Microsoft", "5E5E5E", "microsoft", "white"),
+    "granite_speech_plus": ("IBM", "0F62FE", "ibm", "white"),
     "whisper_large_v3": ("OpenAI", "412991", "openai", "white"),
     "xai_grok": ("xAI", "111111", "", "white"),
 }
