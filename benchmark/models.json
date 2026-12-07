@@ -1479,7 +1479,7 @@
     },
     {
       "id": "cohere_transcribe_2",
-      "display_name": "Cohere Transcribe 2.0 (early access, coscribe-2B-v1.1-rc08)",
+      "display_name": "Cohere Transcribe 2.0 (pre-release checkpoint coscribe-2B-v1.1-rc08)",
       "adapter": "default",
       "single_output": true,
       "languages": {
@@ -1505,7 +1505,7 @@
     },
     {
       "id": "cohere_transcribe_2_nano",
-      "display_name": "Cohere Transcribe 2.0 Nano (early access, coscribe-0.5B-v1.1-rc08)",
+      "display_name": "Cohere Transcribe 2.0 Nano (pre-release checkpoint coscribe-0.5B-v1.1-rc08)",
       "adapter": "default",
       "single_output": true,
       "languages": {

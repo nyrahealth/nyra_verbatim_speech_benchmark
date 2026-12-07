@@ -1568,7 +1568,7 @@
     },
     {
       "model": "cohere_transcribe_2",
-      "display_name": "Cohere Transcribe 2.0 (early access, coscribe-2B-v1.1-rc08)",
+      "display_name": "Cohere Transcribe 2.0 (pre-release checkpoint coscribe-2B-v1.1-rc08)",
       "language": "en",
       "dataset": "nyralabs/disfluency_speech_english",
       "raw_file": "predictions/raw/cohere_transcribe_2/en.json",
@@ -1583,7 +1583,7 @@
     },
     {
       "model": "cohere_transcribe_2",
-      "display_name": "Cohere Transcribe 2.0 (early access, coscribe-2B-v1.1-rc08)",
+      "display_name": "Cohere Transcribe 2.0 (pre-release checkpoint coscribe-2B-v1.1-rc08)",
       "language": "de",
       "dataset": "nyralabs/disfluency_speech_german",
       "raw_file": "predictions/raw/cohere_transcribe_2/de.json",
@@ -1596,7 +1596,7 @@
     },
     {
       "model": "cohere_transcribe_2_nano",
-      "display_name": "Cohere Transcribe 2.0 Nano (early access, coscribe-0.5B-v1.1-rc08)",
+      "display_name": "Cohere Transcribe 2.0 Nano (pre-release checkpoint coscribe-0.5B-v1.1-rc08)",
       "language": "en",
       "dataset": "nyralabs/disfluency_speech_english",
       "raw_file": "predictions/raw/cohere_transcribe_2_nano/en.json",
@@ -1611,7 +1611,7 @@
     },
     {
       "model": "cohere_transcribe_2_nano",
-      "display_name": "Cohere Transcribe 2.0 Nano (early access, coscribe-0.5B-v1.1-rc08)",
+      "display_name": "Cohere Transcribe 2.0 Nano (pre-release checkpoint coscribe-0.5B-v1.1-rc08)",
       "language": "de",
       "dataset": "nyralabs/disfluency_speech_german",
       "raw_file": "predictions/raw/cohere_transcribe_2_nano/de.json",
