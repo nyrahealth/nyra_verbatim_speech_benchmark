@@ -17,6 +17,7 @@ predictions directly into the benchmark schema.
 | `generate_canary_1b_v2.py` | NVIDIA Canary 1B v2 (`nvidia/canary-1b-v2`) |
 | `generate_cartesia_ink_whisper.py` | Cartesia Ink-Whisper (`ink-whisper`) |
 | `generate_cohere_transcribe.py` | Cohere Transcribe (`CohereLabs/cohere-transcribe-03-2026`) |
+| `generate_cohere_transcribe_2.py` | Cohere Transcribe 2.0 and 2.0 Nano (pre-release checkpoints, verbatim mode; `--nano` for Nano) |
 | `generate_crisperwhisper_1.py` | CrisperWhisper 1.0 (`nyrahealth/CrisperWhisper`) |
 | `generate_crisperwhisper_2.py` | CrisperWhisper 2.0 (`nyralabs/CrisperWhisper2.0_large` via the `crisperwhisper` package) |
 | `generate_deepgram_nova3.py` | Deepgram Nova-3 (`nova-3`) |
