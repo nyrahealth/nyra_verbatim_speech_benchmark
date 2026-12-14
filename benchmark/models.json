@@ -1554,6 +1554,84 @@
           ]
         }
       }
+    },
+    {
+      "id": "gemini_35_transcribe",
+      "display_name": "Gemini 3.5 Transcribe (gemini-3.5-transcribe)",
+      "adapter": "default",
+      "single_output": false,
+      "languages": {
+        "en": {
+          "raw_file": "predictions/raw/gemini_35_transcribe/en.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_english",
+          "splits": [
+            "train",
+            "validation",
+            "test"
+          ]
+        },
+        "de": {
+          "raw_file": "predictions/raw/gemini_35_transcribe/de.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_german",
+          "splits": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gemini_38_flash",
+      "display_name": "Gemini 3.8 Flash (gemini-3.8-flash, prompted)",
+      "adapter": "default",
+      "single_output": false,
+      "languages": {
+        "en": {
+          "raw_file": "predictions/raw/gemini_38_flash/en.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_english",
+          "splits": [
+            "train",
+            "validation",
+            "test"
+          ]
+        },
+        "de": {
+          "raw_file": "predictions/raw/gemini_38_flash/de.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_german",
+          "splits": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gemini_transcribe_1",
+      "display_name": "Gemini Transcribe 1 (gemini-transcribe-1)",
+      "adapter": "default",
+      "single_output": false,
+      "languages": {
+        "en": {
+          "raw_file": "predictions/raw/gemini_transcribe_1/en.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_english",
+          "splits": [
+            "train",
+            "validation",
+            "test"
+          ]
+        },
+        "de": {
+          "raw_file": "predictions/raw/gemini_transcribe_1/de.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_german",
+          "splits": [
+            "test"
+          ]
+        }
+      }
     }
   ]
 }

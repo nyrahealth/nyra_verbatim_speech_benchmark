@@ -21,3 +21,4 @@ elevenlabs
 
 # NVIDIA Canary example.
 nemo_toolkit[asr]
+google-genai>=2.22  # Gemini scripts

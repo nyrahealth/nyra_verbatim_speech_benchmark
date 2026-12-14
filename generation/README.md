@@ -27,6 +27,9 @@ predictions directly into the benchmark schema.
 | `generate_inworld_stt1.py` | Inworld STT (`inworld/inworld-stt-1`) |
 | `generate_mai_transcribe_15.py` | MAI-Transcribe-1.5 (Microsoft, `mai-transcribe-1.5`) |
 | `generate_granite_speech_plus.py` | IBM Granite Speech 4.1 2B Plus (`ibm-granite/granite-speech-4.1-2b-plus`, local, needs `transformers>=5.19`) |
+| `generate_gemini_35_transcribe.py` | Google Gemini 3.5 Transcribe (`gemini-3.5-transcribe`, Interactions API; verbatim mode → verbatim, smart mode → intended) |
+| `generate_gemini_transcribe_1.py` | Google Gemini Transcribe 1 (`gemini-transcribe-1`, Interactions API; verbatim mode → verbatim, smart mode → intended) |
+| `generate_gemini_38_flash.py` | Google Gemini 3.8 Flash (`gemini-3.8-flash`, prompted: a verbatim prompt with the benchmark tag conventions → verbatim, a clean-up prompt → intended) |
 | `generate_mai_transcribe_25.py` | MAI-Transcribe-2.5 (Microsoft, `microsoft/mai-transcribe-2.5` via OpenRouter, `transcribeStyle=verbatim`) |
 | `generate_whisper_large_v3.py` | Whisper Large v3 (`openai/whisper-large-v3`) |
 | `generate_xai_grok_stt.py` | xAI Grok Speech-to-Text |

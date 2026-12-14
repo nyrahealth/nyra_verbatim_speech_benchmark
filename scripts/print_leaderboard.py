@@ -40,6 +40,9 @@ PROVIDER_BADGE_CONFIG = {
     "mai_transcribe_15": ("Microsoft", "5E5E5E", "microsoft", "white"),
     "mai_transcribe_25": ("Microsoft", "5E5E5E", "microsoft", "white"),
     "granite_speech_plus": ("IBM", "0F62FE", "ibm", "white"),
+    "gemini_35_transcribe": ("Google", "4285F4", "google", "white"),
+    "gemini_38_flash": ("Google", "4285F4", "google", "white"),
+    "gemini_transcribe_1": ("Google", "4285F4", "google", "white"),
     "whisper_large_v3": ("OpenAI", "412991", "openai", "white"),
     "xai_grok": ("xAI", "111111", "", "white"),
 }
