@@ -1649,6 +1649,90 @@
       "splits": [
         "test"
       ]
+    },
+    {
+      "model": "gemini_35_transcribe",
+      "display_name": "Gemini 3.5 Transcribe (gemini-3.5-transcribe)",
+      "language": "en",
+      "dataset": "nyralabs/disfluency_speech_english",
+      "raw_file": "predictions/raw/gemini_35_transcribe/en.json",
+      "source_file": "",
+      "normalized_file": "predictions/normalized/gemini_35_transcribe/en.jsonl",
+      "num_records": 4957,
+      "splits": [
+        "test",
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "model": "gemini_35_transcribe",
+      "display_name": "Gemini 3.5 Transcribe (gemini-3.5-transcribe)",
+      "language": "de",
+      "dataset": "nyralabs/disfluency_speech_german",
+      "raw_file": "predictions/raw/gemini_35_transcribe/de.json",
+      "source_file": "",
+      "normalized_file": "predictions/normalized/gemini_35_transcribe/de.jsonl",
+      "num_records": 202,
+      "splits": [
+        "test"
+      ]
+    },
+    {
+      "model": "gemini_38_flash",
+      "display_name": "Gemini 3.8 Flash (gemini-3.8-flash, prompted)",
+      "language": "en",
+      "dataset": "nyralabs/disfluency_speech_english",
+      "raw_file": "predictions/raw/gemini_38_flash/en.json",
+      "source_file": "",
+      "normalized_file": "predictions/normalized/gemini_38_flash/en.jsonl",
+      "num_records": 4954,
+      "splits": [
+        "test",
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "model": "gemini_38_flash",
+      "display_name": "Gemini 3.8 Flash (gemini-3.8-flash, prompted)",
+      "language": "de",
+      "dataset": "nyralabs/disfluency_speech_german",
+      "raw_file": "predictions/raw/gemini_38_flash/de.json",
+      "source_file": "",
+      "normalized_file": "predictions/normalized/gemini_38_flash/de.jsonl",
+      "num_records": 202,
+      "splits": [
+        "test"
+      ]
+    },
+    {
+      "model": "gemini_transcribe_1",
+      "display_name": "Gemini Transcribe 1 (gemini-transcribe-1)",
+      "language": "en",
+      "dataset": "nyralabs/disfluency_speech_english",
+      "raw_file": "predictions/raw/gemini_transcribe_1/en.json",
+      "source_file": "",
+      "normalized_file": "predictions/normalized/gemini_transcribe_1/en.jsonl",
+      "num_records": 4957,
+      "splits": [
+        "test",
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "model": "gemini_transcribe_1",
+      "display_name": "Gemini Transcribe 1 (gemini-transcribe-1)",
+      "language": "de",
+      "dataset": "nyralabs/disfluency_speech_german",
+      "raw_file": "predictions/raw/gemini_transcribe_1/de.json",
+      "source_file": "",
+      "normalized_file": "predictions/normalized/gemini_transcribe_1/de.jsonl",
+      "num_records": 202,
+      "splits": [
+        "test"
+      ]
     }
   ]
 }
