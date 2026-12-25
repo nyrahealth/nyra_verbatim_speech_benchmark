@@ -1733,6 +1733,19 @@
       "splits": [
         "test"
       ]
+    },
+    {
+      "model": "oriole",
+      "display_name": "Oriole (fine-tuned Whisper large-v3-turbo, closed weights)",
+      "language": "en",
+      "dataset": "nyralabs/disfluency_speech_english",
+      "raw_file": "predictions/raw/oriole/en.json",
+      "source_file": "",
+      "normalized_file": "predictions/normalized/oriole/en.jsonl",
+      "num_records": 249,
+      "splits": [
+        "test"
+      ]
     }
   ]
 }

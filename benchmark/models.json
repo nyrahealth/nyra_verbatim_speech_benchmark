@@ -1632,6 +1632,22 @@
           ]
         }
       }
+    },
+    {
+      "id": "oriole",
+      "display_name": "Oriole (fine-tuned Whisper large-v3-turbo, closed weights)",
+      "adapter": "default",
+      "single_output": true,
+      "languages": {
+        "en": {
+          "raw_file": "predictions/raw/oriole/en.json",
+          "source_file": "",
+          "dataset": "nyralabs/disfluency_speech_english",
+          "splits": [
+            "test"
+          ]
+        }
+      }
     }
   ]
 }
